@@ -1,0 +1,5 @@
+/home/hansel/proyectos/desa/A1000-Unison/A1000Unison/build/linux-ninja/CMakeFiles/iPlug2_Extras_FlexBox_obj.dir
+/home/hansel/proyectos/desa/A1000-Unison/A1000Unison/build/linux-ninja/CMakeFiles/A1000Unison-app.dir
+/home/hansel/proyectos/desa/A1000-Unison/A1000Unison/build/linux-ninja/CMakeFiles/A1000Unison-vst3.dir
+/home/hansel/proyectos/desa/A1000-Unison/A1000Unison/build/linux-ninja/CMakeFiles/edit_cache.dir
+/home/hansel/proyectos/desa/A1000-Unison/A1000Unison/build/linux-ninja/CMakeFiles/rebuild_cache.dir
